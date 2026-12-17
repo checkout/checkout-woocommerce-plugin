@@ -657,6 +657,17 @@ namespace CheckoutComWC\Vendor {
     array (
     ),
   ),
+  'GuzzleHttp\\Promise\\State' => 
+  array (
+    'type' => 'class',
+    'classname' => 'State',
+    'isabstract' => false,
+    'namespace' => 'GuzzleHttp\\Promise',
+    'extends' => 'CheckoutComWC\\Vendor\\GuzzleHttp\\Promise\\State',
+    'implements' => 
+    array (
+    ),
+  ),
   'GuzzleHttp\\Promise\\TaskQueue' => 
   array (
     'type' => 'class',
